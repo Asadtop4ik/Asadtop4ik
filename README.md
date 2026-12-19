@@ -19,7 +19,6 @@
 
 ### 💼 Experience
 
-- 🧠 **2+ years** of professional experience in backend development  
 - 🏗 Built **ERP** and **Warehouse Management Systems (WMS)** from scratch  
 - 📲 Developed backends for **mobile apps** (movies, Pomodoro, e-commerce, and more)  
 - 🔐 Implemented **JWT-based authentication** with **role-based permissions** using Djoser  
