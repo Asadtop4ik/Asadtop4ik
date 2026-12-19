@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Asadbek Azamatov</h1>
-<h3 align="center">🔥 Passionate Python Backend Developer | 2+ Years of Experience | Framework Creator | Open Source Enthusiast</h3>
+<h3 align="center">🔥 Passionate Python Backend Developer | Framework Creator | Open Source Enthusiast</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=4000&pause=1000&color=58A6FF&center=true&width=500&lines=Python+Backend+Developer;Django+%7C+DRF+%7C+PostgreSQL+Expert;Creator+of+AsadStack+Framework;Always+exploring+new+tech;Clean+Code+%E2%9C%85+Clean+Mind+%E2%9C%A8" alt="Typing SVG" />
